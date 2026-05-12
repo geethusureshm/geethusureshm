@@ -1,119 +1,97 @@
-# 👩‍🔬 About This Repository
+# 👩‍🔬 Geethu Suresh
 
-This repository represents my transition from **classical molecular biology and fungal biotechnology** into **human genomics and translational bioinformatics**, integrating wet-lab expertise with computational transcriptome analysis.
+## Molecular Biologist | Transcriptomics Researcher | Emerging Human Genomics Analyst
+
+I am a molecular biologist with interdisciplinary research experience spanning **fungal biotechnology, plant molecular biology and  transcriptomics**. My work combines strong wet-lab expertise with growing specialization in bioinformatics and genomics.
 
 ---
 
-## 🌱 Scientific Background
+## 🌱 Research Background
 
-I began my research career in **molecular biology and fungal biotechnology**, working extensively on:
-
-- Fungal lignocellulosic degradation systems
-- RNA-seq analysis, differential gene expression, pathway analysis, and functional enrichment approaches 
-- Enzyme production (especially laccase-mediated delignification)
-- Solid-state fermentation systems
-- Plant biomass valorization (notably tender coconut fiber and agricultural waste)
+My scientific training began in **fungal  and plant molecular biology **, with a focus on transcriptomics analysisi to understand lignin degradation mechanism.
 
 My PhD work focused on understanding and engineering **white-rot fungi such as _Pleurotus pulmonarius_ and _Trametes versicolor_** for sustainable biopulping applications. This included:
 
 - Transcriptomic analysis of lignocellulose degradation pathways
 - Optimization of enzyme production using low-cost substrates (e.g., corn steep liquor)
 - Mechanistic insights into lignin degradation and biomass conversion
-- Application development in sustainable materials and circular bioeconomy
+- Application development in sustainable materials
+
 
 This phase built my foundation in:
+
 ✔ Wet lab molecular biology  
 ✔ Enzyme biochemistry  
 ✔ Fungal genetics  
 ✔ Experimental design and optimization  
 ✔ RNA-based functional biology  
 
+
 ---
 
-## 🧬 Transition to Human Genomics
+## 🧬 Current Transition into Human Genomics
 
-With growing interest in disease biology and translational science, I have transitioned into **human transcriptomics and rare disease genomics**, focusing on:
+With growing interest in disease biology and translational science, I am currently expanding my expertise into:
 
 - RNA-seq based differential gene expression analysis
 - Functional enrichment and pathway interpretation
 - Integration of public clinical variant databases (ClinVar)
 - Prioritization of candidate disease-associated genes
 
-This repository reflects my work on:
-- Human transcriptome datasets (GEO-based analysis)
-- Differential expression profiling using R (limma/voom)
-- GO and KEGG pathway enrichment (g:Profiler, Metascape)
-- Integration of ClinVar pathogenic gene information
-- Identification of immune-related gene signatures
+My recent projects focus on integrating transcriptomic signatures wit clinically annotated variant datasets to identify biologically relevant disease-associated genes.
 
 ---
 
-## 🧪 Current Focus
+## 🔬 Technical Skills
 
-I am currently developing expertise in:
+### Wet Lab Expertise
+- RNA extraction and molecular biology techniques
+- Fungal culture and fermentation systems
+- Enzyme assays and optimization
+- Experimental design and statistical analysis
 
-- Human disease transcriptomics
-- Rare disease gene prioritization
-- Multi-omics data integration
-- Translational bioinformatics pipelines in R
-- Reproducible computational workflows
-
-A key emphasis is connecting **molecular-level gene expression changes** with **clinically annotated genetic variants**, bridging basic biology with human disease relevance.
-
----
-
-## 🔬 Skills Highlighted in This Project
-
-### Wet Lab Foundation
-- Fungal culture and enzyme assays
-- Biomass degradation experiments
-- RNA extraction and experimental design
-- Bioprocess optimization
-
-### Computational Biology
-- RNA-seq differential expression (R / limma)
-- Gene annotation and filtering
-- Functional enrichment (GO, KEGG)
+### Computational Biology & Bioinformatics
+- RNA-seq analysis in R
+- Differential gene expression analysis (limma)
+- GO and KEGG enrichment analysis (g:Profiler, Metascape)
 - ClinVar data parsing and integration
-- Data visualization (PCA, volcano plots)
-
-### Bioinformatics Pipeline Design
-- Modular R scripting
-- Reproducible analysis workflows
-- Data integration strategies
-- Candidate gene prioritization
+- Transcriptomic visualization (PCA, volcano plots)
+- Data wrangling and reproducible workflows
 
 ---
 
-## 🧠 Scientific Objective
+## 📂 Featured Projects
 
-The goal of this project is to demonstrate how **transcriptomic signatures and clinical variant databases can be integrated** to prioritize biologically and clinically relevant genes, particularly in immune-related disease contexts.
+### 🧬 ClinVar–Transcriptome Integration
+Integration of human transcriptomic differential expression data with ClinVar pathogenic variant annotations for candidate gene prioritization in immune-related disease contexts.
 
----
-
-## 📌 Key Outcome
-
-This work identifies **overlapping genes between differential expression signatures and ClinVar-annotated immune disease genes**, enabling:
-
-- Prioritization of candidate disease genes
-- Functional interpretation of transcriptomic changes
-- A bridge between experimental biology and clinical genomics
+### 🌿 Fungal Transcriptomics and Biopulping
+Comparative transcriptomic analysis of ligninolytic fungi for sustainable biomass delignification and enzyme production optimization.
 
 ---
 
-## 🚀 Long-Term Direction
+## 🎯 Research Interests
 
-My long-term goal is to work at the interface of:
-
-> **Molecular biology + functional genomics **
-
-with a focus on:
-- rare disease mechanisms
-- functional genomics
-- biomarker discovery
-- integrative omics approaches
+- Functional genomics
+- Human disease transcriptomics
+- Rare disease biology
+- Multi-omics integration
+- Translational bioinformatics
+- Molecular mechanisms of disease
 
 ---
 
-## 📫 Contact
+## 🚀 Long-Term Goal
 
+My long-term goal is to work at the intersection of:
+
+> Molecular Biology + Computational Genomics + Translational Medicine
+
+with a focus on developing integrative approaches for understanding disease mechanisms and identifying biologically meaningful therapeutic targets.
+
+---
+
+## 📫 Connect
+
+- GitHub: https://github.com/geethusureshm
+- LinkedIn: www.linkedin.com/in/geethu-suresh-phd
